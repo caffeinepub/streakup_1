@@ -1,0 +1,85 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Warm cream background */
+    --background: 0.965 0.018 84;
+    --foreground: 0.145 0 0;
+
+    /* Card: slightly whiter */
+    --card: 0.99 0.005 84;
+    --card-foreground: 0.145 0 0;
+
+    --popover: 0.99 0.005 84;
+    --popover-foreground: 0.145 0 0;
+
+    /* Primary: teal */
+    --primary: 0.73 0.1 185;
+    --primary-foreground: 0.99 0 0;
+
+    /* Secondary: light mint */
+    --secondary: 0.97 0.018 195;
+    --secondary-foreground: 0.145 0 0;
+
+    /* Muted */
+    --muted: 0.95 0.01 84;
+    --muted-foreground: 0.44 0 0;
+
+    /* Accent: same as teal at low opacity */
+    --accent: 0.97 0.018 195;
+    --accent-foreground: 0.145 0 0;
+
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Borders */
+    --border: 0.88 0.012 84;
+    --input: 0.88 0.012 84;
+    --ring: 0.73 0.1 185;
+
+    /* Charts - teal palette */
+    --chart-1: 0.73 0.1 185;
+    --chart-2: 0.63 0.08 185;
+    --chart-3: 0.85 0.07 185;
+    --chart-4: 0.55 0.12 185;
+    --chart-5: 0.45 0.1 185;
+
+    /* Sidebar */
+    --sidebar: 0.99 0.005 84;
+    --sidebar-foreground: 0.145 0 0;
+    --sidebar-primary: 0.73 0.1 185;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.97 0.018 195;
+    --sidebar-accent-foreground: 0.145 0 0;
+    --sidebar-border: 0.88 0.012 84;
+    --sidebar-ring: 0.73 0.1 185;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
